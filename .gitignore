@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+ledger.db
+.pytest_cache/
+.venv/
+.coverage
+.env.secret
